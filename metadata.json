@@ -1,0 +1,10 @@
+{
+  "name": "PadDeck",
+  "description": "Soundboard latensi rendah untuk Discord dan Valorant dengan kontrol volume per-suara, hotkey khusus, dan routing virtual audio.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
